@@ -1,0 +1,13 @@
+lpe
+escape
+*.o
+.env
+.env.*
+*token*
+*.pem
+*.key
+id_rsa*
+vmlinux
+bzImage
+*.cpio
+*.img
